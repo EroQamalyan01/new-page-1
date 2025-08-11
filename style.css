@@ -1,0 +1,81 @@
+.vernagir{
+    color: rgb(67, 63, 63);
+    text-align: center;
+}
+.text{
+    color: rgb(67, 63, 63);
+    text-align: center;
+}
+.vernagirtext{
+    width: 500px;
+    margin-left:200px;
+}
+.glxavor{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+img{
+    width: 250px;
+    height: 250px; 
+    border-radius: 25px;
+}
+h3{
+    color: rgb(67, 63, 63);
+}
+a{
+    text-decoration: none;
+    color: green;
+}
+.nkartext1{
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px black;
+    cursor: pointer;
+    width: 300px;
+  
+}
+.nkartext2{
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px black;
+    cursor: pointer;
+    width: 300px;
+}
+img{
+    width: 100%;
+}
+.text2{
+    padding: 25px 28px;
+}
+.text1{
+    padding: 25px 28px;
+}
+.nkarner{
+    display: flex;
+}
+.nkartext3{
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px black;
+    cursor: pointer;
+    width: 300px;
+}
+.text3{
+    padding: 25px 28px;
+}
+.nkarner{
+    grid-template-columns: 1fr;
+    gap: 24px;
+    
+}
+.position1{
+    position: relative;
+    bottom: 100px;
+    background-color: rgb(190, 190, 190);
+    width: 200px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
